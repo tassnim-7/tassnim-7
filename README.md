@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Tasnim Tlaili 👋
 
-<!--
-**tassnim-7/tassnim-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year Information Technologies student at **ISET Mahdia**, exploring software development, web design, and embedded hardware.
 
-Here are some ideas to get you started:
+#### 🛠️ Technologies & Tools
+- **Languages:** C, Python, HTML5, CSS3, JavaScript
+- **Systems & Scientific Computing:** Linux (Ubuntu), Git, GNU Octave
+- **Hardware & Microcontrollers:** Arduino Uno, ESP32, Sensors & Displays (DHT11, SSD1306 OLED, SG90)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Currently Focused On
+- Building responsive web interfaces and strengthening core algorithmic problem-solving in C and Python.
+- Prototyping sensor-driven microcontroller projects.
+
+#### 📫 Connect
+- **Email:** tasnimtlaili@gmail.com
